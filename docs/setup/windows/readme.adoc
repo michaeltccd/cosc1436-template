@@ -11,19 +11,13 @@ Out of the box Windows does not show the file extension.
 Most files have a file extension that help identify the type of file but users are generally not concerned with this. 
 Showing the file extensions helps avoid accidentally changing the wrong files.
 
-. Open `Windows Explorer` (not Internet Explorer).
-. For Windows 11
-.. Go to the `View` option in the ribbon bar.
-.. Go to `Show \ File name extensions` in the menu.
-. For Windows 10
-.. Go to the `View` tab in the ribbon bar.
-.. Check the option `File name extensions`
+. Open the `Settings` app
+. Search for `Developer`
+. Under `File Explorer`
+.. Check `Show file extensions`
+.. Check `Show hidden and system files`
 +
 image:fileextensions.png[File Extensions]
-. For older Windows versions
-.. Press the Alt key to bring up the menu for Explorer and select `Tools \ Options`
-.. Go to the `View` tab.
-... Uncheck the option `Hide file extensions for known file types`.
 
 All files shown in Windows Explorer will now show the (generally 3 letter) file extension after the file name (ex. Explorer.exe).
 
