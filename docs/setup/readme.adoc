@@ -7,7 +7,7 @@ v1.0
 
 Before you begin note the following prerequisites for your environment. Refer to the official requirements https://docs.microsoft.com/en-us/visualstudio/releases/2022/system-requirements[here].
 
-- Windows 10 1909 or higher or Windows 11 version 21H2 or higher
+- Windows 11 version 24H2 or higher
 - 1.8 Ghz or faster processor (quad core or higher strongly recommended)
 - 4 GB memory (16 GB or more strongly recommended)
 - 20+ GB hard drive space
@@ -19,7 +19,7 @@ WARNING: Mac, Linux and Android are not supported operating systems. These platf
 
 In addition to the prerequisites for the course you also need the following software.
 
-- Visual Studio 2022
+- Visual Studio 2026
 - Github account
 
 NOTE: We will discuss all this during the first week of class. You do not need to complete this before we talk about it. If you do decide to set this up before class then note that you may need to redo it in order to align with class requirements.
